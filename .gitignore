@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+credentials*.json
+token*.json
+*.pem
+*.key
+*.eml
+outputs/
+.tmp/
+__pycache__/
+*.pyc
+.DS_Store
