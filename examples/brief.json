@@ -1,0 +1,26 @@
+{
+  "brand": "Workflow Notes",
+  "title": "AI automation for small businesses",
+  "intro": "Start with one repeatable task, such as sorting customer inquiries. AI can help draft a response or suggest a category while your team stays in control of what goes out.",
+  "sections": [
+    {
+      "title": "1. Pick a small, repeatable task",
+      "body": "Try drafting replies to common questions about opening hours or returns. The SBA identifies marketing content and everyday business tasks as possible starting points for AI. Choose a task with clear rules and keep a person responsible for the final answer.",
+      "source": "https://legacy.sba.gov/business-guide/manage-your-business/small-business-ai-basics",
+      "source_name": "SBA small business AI basics"
+    },
+    {
+      "title": "2. Map the steps",
+      "body": "For a shop inbox, the flow could be: receive a question, identify its topic, draft a reply from your approved FAQ, and send it to a staff member for review. Route unusual requests to a person.",
+      "source": "https://learn.microsoft.com/en-us/power-automate/work-with-triggers-actions",
+      "source_name": "Microsoft Learn on triggers and actions"
+    },
+    {
+      "title": "3. Protect data and check results",
+      "body": "Use sample questions during testing and avoid sharing unnecessary customer details with AI tools. Review drafts for accuracy. Track review time and errors against your current process before expanding the workflow.",
+      "source": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+      "source_name": "NIST AI risk management guidance"
+    }
+  ],
+  "takeaway": "This week, test five fictional customer questions. Check whether each draft uses the right policy and flag anything that needs a human decision."
+}
